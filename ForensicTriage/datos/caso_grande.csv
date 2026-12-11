@@ -1,0 +1,25 @@
+id;nombre;categoria;tiempoMin;valorProbatorio
+EV-01;Volcado de memoria RAM;VOLATIL;12;70
+EV-02;Logs del Firewall;RED;18;95
+EV-03;Imagen disco servidor;DISCO;45;180
+EV-04;Historial navegador;NAVEGACION;14;40
+EV-05;Correos sospechosos (.pst);CORREO;28;85
+EV-06;Metadatos USB incautado;PERIFERICO;9;35
+EV-07;Captura de trafico PCAP;RED;35;130
+EV-08;Registro de eventos Windows;SISTEMA;22;75
+EV-09;Base de datos de clientes;DISCO;40;150
+EV-10;Cookies y sesiones;NAVEGACION;8;28
+EV-11;Logs del servidor web;RED;16;80
+EV-12;Imagen de movil Android;MOVIL;50;190
+EV-13;Chats de mensajeria;MOVIL;24;90
+EV-14;Papelera de reciclaje;DISCO;6;18
+EV-15;Registro de Windows (hives);SISTEMA;19;65
+EV-16;Logs de autenticacion VPN;RED;13;72
+EV-17;Cache DNS volatil;VOLATIL;5;32
+EV-18;Historial de comandos shell;SISTEMA;7;48
+EV-19;Adjuntos de correo;CORREO;21;60
+EV-20;Copia de seguridad cifrada;DISCO;38;110
+EV-21;Logs de proxy corporativo;RED;26;88
+EV-22;Fotos con metadatos EXIF;MOVIL;11;38
+EV-23;Tareas programadas sospechosas;SISTEMA;10;55
+EV-24;Memoria de proceso malicioso;VOLATIL;32;140

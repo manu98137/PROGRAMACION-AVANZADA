@@ -1,0 +1,7 @@
+id;nombre;categoria;tiempoMin;valorProbatorio
+EV-01;Volcado de memoria RAM;VOLATIL;10;60
+EV-02;Logs del Firewall;RED;20;100
+EV-03;Imagen disco servidor;DISCO;30;120
+EV-04;Historial navegador;NAVEGACION;15;45
+EV-05;Correos sospechosos (.pst);CORREO;25;70
+EV-06;Metadatos USB incautado;PERIFERICO;12;30
